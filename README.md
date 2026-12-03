@@ -5,7 +5,7 @@ A small Python package for basic dataset cleaning.
 ## Installation
 
 ```bash
-pip install example-package-satyam-dubey99
+pip install data_cleaner
 ```
 
 ## Usage
