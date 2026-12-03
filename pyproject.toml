@@ -3,10 +3,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "example_package_satyam_dubey99"
+name = "Satyam.Dubey99"
 version = "0.0.1"
 authors = [
-  { name = "Satyam Dubey" },
+  { name = "Satyam Dubey", email= "satyamthesupreme@gmail.com" },
 ]
 description = "A small example package"
 readme = "README.md"
