@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "Satyam.Dubey99"
+name = "etl_agent"
 version = "0.0.1"
 authors = [
   { name = "Satyam Dubey", email = "satyamthesupreme@gmail.com" },

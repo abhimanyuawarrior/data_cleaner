@@ -5,7 +5,7 @@ A small Python package for basic dataset cleaning.
 ## Installation
 
 ```bash
-pip install Satyam.Dubey99
+pip install etl_agent
 ```
 
 ## Usage
