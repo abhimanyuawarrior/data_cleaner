@@ -5,7 +5,7 @@ A small Python package for basic dataset cleaning.
 ## Installation
 
 ```bash
-python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple etl_agent==0.0.1
+python -m pip install etl_agent
 ```
 
 ## Usage
