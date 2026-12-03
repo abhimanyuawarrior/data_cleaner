@@ -3,12 +3,25 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "data-cleaner"
-version = "0.1.0"
-description = "A simple Python library for data cleaning and preprocessing"
+name = "example_package_satyam_dubey99"
+version = "0.0.1"
+authors = [
+  { name = "Satyam Dubey" },
+]
+description = "A small example package"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["pandas>=2.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/abhimanyuawarrior/data_cleaner"
+Issues = "https://github.com/abhimanyuawarrior/data_cleaner/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/data_cleaner"]
